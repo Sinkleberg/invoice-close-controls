@@ -1,0 +1,5 @@
+*.py -text
+*.pdf -text
+*.csv -text
+*.jsonl -text
+grading/** -text

@@ -1,0 +1,30 @@
+{
+  "clear": {
+    "file": "51d22c09b503.pdf",
+    "page": 1,
+    "sku": "01798",
+    "source_line": 9,
+    "source_box": [
+      211,
+      1295,
+      1897,
+      1342
+    ],
+    "amount_cents": 7335,
+    "status": "CLEAR"
+  },
+  "hold": {
+    "file": "b0e53d38aba9.pdf",
+    "page": 1,
+    "sku": "01655",
+    "source_line": 7,
+    "source_box": [
+      211,
+      1059,
+      1862,
+      1105
+    ],
+    "amount_cents": null,
+    "status": "HOLD"
+  }
+}

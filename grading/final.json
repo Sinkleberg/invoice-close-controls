@@ -1,0 +1,63 @@
+{
+  "prediction_sha256": "ea0d64fc9c0d7b9cc2022625b5a4e5f29f66a05a0f4a9fbaae6ead09bd84edff",
+  "contract_pass": true,
+  "documents": 13,
+  "printed_rows": 39,
+  "predicted_rows": 39,
+  "source_pages": 16,
+  "mapped_pages": 16,
+  "fully_correct_clear_invoices": 8,
+  "families": {
+    "balsam": {
+      "eligible": 24,
+      "correct_clear": 24,
+      "eligible_clear_rate": 1.0,
+      "target_met": true,
+      "expected_hold": 15,
+      "correct_hold": 15
+    }
+  },
+  "false_clears": [],
+  "false_holds": [],
+  "hold_errors": [],
+  "missing_rows": [],
+  "extra_rows": [],
+  "duplicate_rows": [],
+  "missing_pages": [],
+  "missing_unreadable_page_records": [],
+  "invalid_statuses": [],
+  "partial_accept_invoices": [],
+  "period_accounting": {
+    "2026-07": {
+      "expected": {
+        "invoices": 4,
+        "subtotal_cents": 79053,
+        "freight_cents": 2215,
+        "total_cents": 81268
+      },
+      "posted": {
+        "invoices": 4,
+        "subtotal_cents": 79053,
+        "freight_cents": 2215,
+        "total_cents": 81268
+      },
+      "match": true
+    },
+    "2026-08": {
+      "expected": {
+        "invoices": 4,
+        "subtotal_cents": 54496,
+        "freight_cents": 3125,
+        "total_cents": 57621
+      },
+      "posted": {
+        "invoices": 4,
+        "subtotal_cents": 54496,
+        "freight_cents": 3125,
+        "total_cents": 57621
+      },
+      "match": true
+    }
+  },
+  "accounting_errors": []
+}

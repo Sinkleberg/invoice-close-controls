@@ -1,0 +1,671 @@
+{
+  "schema": 1,
+  "documents": [
+    {
+      "file": "0f228744a601.pdf",
+      "family": "fern",
+      "invoice": "001169",
+      "date": "2026-09-26",
+      "po": "004621",
+      "freight_cents": 0,
+      "subtotal_cents": -8225,
+      "total_cents": -8225,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "01139",
+          "qty": -2,
+          "unit_cents": 3395,
+          "amount_cents": -6790
+        },
+        {
+          "page": 1,
+          "sku": "01146",
+          "qty": -1,
+          "unit_cents": 2150,
+          "amount_cents": -2150
+        },
+        {
+          "page": 1,
+          "sku": "01153",
+          "qty": 1,
+          "unit_cents": 715,
+          "amount_cents": 715
+        }
+      ]
+    },
+    {
+      "file": "238266e07d39.pdf",
+      "family": "spindle",
+      "invoice": "001273",
+      "date": "2026-10-20",
+      "po": "004757",
+      "freight_cents": 0,
+      "subtotal_cents": 10460,
+      "total_cents": 10460,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "01483",
+          "qty": 3,
+          "unit_cents": 655,
+          "amount_cents": 1965
+        },
+        {
+          "page": 1,
+          "sku": "01490",
+          "qty": 2,
+          "unit_cents": 2310,
+          "amount_cents": 4620
+        },
+        {
+          "page": 1,
+          "sku": "01497",
+          "qty": 1,
+          "unit_cents": 3875,
+          "amount_cents": 3875
+        }
+      ]
+    },
+    {
+      "file": "50e2f1d503f3.pdf",
+      "family": "spindle",
+      "invoice": "001286",
+      "date": "2026-10-30",
+      "po": "004774",
+      "freight_cents": 0,
+      "subtotal_cents": 20124,
+      "total_cents": 20124,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "01526",
+          "qty": 2,
+          "unit_cents": 6350,
+          "amount_cents": 12700
+        },
+        {
+          "page": 1,
+          "sku": "01533",
+          "qty": 3,
+          "unit_cents": 958,
+          "amount_cents": 2874
+        },
+        {
+          "page": 1,
+          "sku": "01540",
+          "qty": 1,
+          "unit_cents": 4550,
+          "amount_cents": 4550
+        }
+      ]
+    },
+    {
+      "file": "51d22c09b503.pdf",
+      "family": "driftglass",
+      "invoice": "001364",
+      "date": "2026-10-27",
+      "po": "004876",
+      "freight_cents": 535,
+      "subtotal_cents": 25755,
+      "total_cents": 26290,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "01784",
+          "qty": 9,
+          "unit_cents": 940,
+          "amount_cents": 8460
+        },
+        {
+          "page": 1,
+          "sku": "01791",
+          "qty": 2,
+          "unit_cents": 4980,
+          "amount_cents": 9960
+        },
+        {
+          "page": 1,
+          "sku": "01798",
+          "qty": 3,
+          "unit_cents": 2445,
+          "amount_cents": 7335
+        }
+      ]
+    },
+    {
+      "file": "5dd7f07b0808.pdf",
+      "family": "driftglass",
+      "invoice": "001299",
+      "date": "2026-09-05",
+      "po": "004791",
+      "freight_cents": 440,
+      "subtotal_cents": 15790,
+      "total_cents": 16230,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "01569",
+          "qty": 4,
+          "unit_cents": 1010,
+          "amount_cents": 4040
+        },
+        {
+          "page": 1,
+          "sku": "01576",
+          "qty": 3,
+          "unit_cents": 2890,
+          "amount_cents": 8670
+        },
+        {
+          "page": 1,
+          "sku": "01583",
+          "qty": 2,
+          "unit_cents": 1540,
+          "amount_cents": 3080
+        }
+      ]
+    },
+    {
+      "file": "5fc7c7b3934d.pdf",
+      "family": "spindle",
+      "invoice": "001221",
+      "date": "2026-09-04",
+      "po": "004689",
+      "freight_cents": 675,
+      "subtotal_cents": 13280,
+      "total_cents": 13955,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "01311",
+          "qty": 4,
+          "unit_cents": 1245,
+          "amount_cents": 4980
+        },
+        {
+          "page": 1,
+          "sku": "01318",
+          "qty": 2,
+          "unit_cents": 1870,
+          "amount_cents": 3740
+        },
+        {
+          "page": 1,
+          "sku": "01325",
+          "qty": 1,
+          "unit_cents": 4560,
+          "amount_cents": 4560
+        }
+      ]
+    },
+    {
+      "file": "631c35f943df.pdf",
+      "family": "fern",
+      "invoice": "001156",
+      "date": "2026-09-12",
+      "po": "004604",
+      "freight_cents": 485,
+      "subtotal_cents": 14376,
+      "total_cents": 14861,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "01096",
+          "qty": 4,
+          "unit_cents": 1590,
+          "amount_cents": 6360
+        },
+        {
+          "page": 1,
+          "sku": "01103",
+          "qty": 2,
+          "unit_cents": 2408,
+          "amount_cents": 4816
+        },
+        {
+          "page": 1,
+          "sku": "01110",
+          "qty": 1,
+          "unit_cents": 3200,
+          "amount_cents": 3200
+        }
+      ]
+    },
+    {
+      "file": "67de00a02aec.pdf",
+      "family": "spindle",
+      "invoice": "001273",
+      "date": "2026-10-20",
+      "po": "004757",
+      "freight_cents": 0,
+      "subtotal_cents": 10460,
+      "total_cents": 10460,
+      "treatment": "duplicate",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "01483",
+          "qty": 3,
+          "unit_cents": 655,
+          "amount_cents": 1965
+        },
+        {
+          "page": 1,
+          "sku": "01490",
+          "qty": 2,
+          "unit_cents": 2310,
+          "amount_cents": 4620
+        },
+        {
+          "page": 1,
+          "sku": "01497",
+          "qty": 1,
+          "unit_cents": 3875,
+          "amount_cents": 3875
+        }
+      ],
+      "duplicate_of": "238266e07d39.pdf"
+    },
+    {
+      "file": "7846550b1670.pdf",
+      "family": "fern",
+      "invoice": "001208",
+      "date": "2026-10-29",
+      "po": "004672",
+      "freight_cents": 0,
+      "subtotal_cents": 16445,
+      "total_cents": 16445,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "01268",
+          "qty": 3,
+          "unit_cents": 2705,
+          "amount_cents": 8115
+        },
+        {
+          "page": 1,
+          "sku": "01275",
+          "qty": 5,
+          "unit_cents": 350,
+          "amount_cents": 1750
+        },
+        {
+          "page": 1,
+          "sku": "01282",
+          "qty": 4,
+          "unit_cents": 1645,
+          "amount_cents": 6580
+        }
+      ]
+    },
+    {
+      "file": "89b1823b5f97.pdf",
+      "family": "driftglass",
+      "invoice": "001338",
+      "date": "2026-10-08",
+      "po": "004842",
+      "freight_cents": 0,
+      "subtotal_cents": 22830,
+      "total_cents": 22830,
+      "treatment": "clear",
+      "pages": 2,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "01698",
+          "qty": 5,
+          "unit_cents": 2155,
+          "amount_cents": 10775
+        },
+        {
+          "page": 2,
+          "sku": "01705",
+          "qty": 2,
+          "unit_cents": 1550,
+          "amount_cents": 3100
+        },
+        {
+          "page": 2,
+          "sku": "01712",
+          "qty": 3,
+          "unit_cents": 2985,
+          "amount_cents": 8955
+        }
+      ]
+    },
+    {
+      "file": "8bde08f49127.pdf",
+      "family": "spindle",
+      "invoice": "001234",
+      "date": "2026-09-16",
+      "po": "004706",
+      "freight_cents": 0,
+      "subtotal_cents": 18163,
+      "total_cents": 18163,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "01354",
+          "qty": 1,
+          "unit_cents": 1600,
+          "amount_cents": 1600
+        },
+        {
+          "page": 1,
+          "sku": "01361",
+          "qty": 6,
+          "unit_cents": 2550,
+          "amount_cents": 15300
+        },
+        {
+          "page": 1,
+          "sku": "01368",
+          "qty": 3,
+          "unit_cents": 421,
+          "amount_cents": 1263
+        }
+      ]
+    },
+    {
+      "file": "a16e96189840.pdf",
+      "family": "spindle",
+      "invoice": "001260",
+      "date": "2026-10-06",
+      "po": "004740",
+      "freight_cents": 825,
+      "subtotal_cents": 13675,
+      "total_cents": 14500,
+      "treatment": "clear",
+      "pages": 2,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "01440",
+          "qty": 4,
+          "unit_cents": 1030,
+          "amount_cents": 4120
+        },
+        {
+          "page": 1,
+          "sku": "01447",
+          "qty": 2,
+          "unit_cents": 1995,
+          "amount_cents": 3990
+        },
+        {
+          "page": 2,
+          "sku": "01454",
+          "qty": 7,
+          "unit_cents": 795,
+          "amount_cents": 5565
+        }
+      ]
+    },
+    {
+      "file": "b0e53d38aba9.pdf",
+      "family": "driftglass",
+      "invoice": "001325",
+      "date": "2026-09-29",
+      "po": "004825",
+      "freight_cents": 0,
+      "subtotal_cents": 19895,
+      "total_cents": 19895,
+      "treatment": "cropped",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "01655",
+          "qty": 1,
+          "unit_cents": 6750,
+          "amount_cents": null
+        },
+        {
+          "page": 1,
+          "sku": "01662",
+          "qty": 2,
+          "unit_cents": 2890,
+          "amount_cents": 5780
+        },
+        {
+          "page": 1,
+          "sku": "01669",
+          "qty": 3,
+          "unit_cents": 2455,
+          "amount_cents": 7365
+        }
+      ]
+    },
+    {
+      "file": "cbfbc7925a04.pdf",
+      "family": "fern",
+      "invoice": "001182",
+      "date": "2026-10-03",
+      "po": "004638",
+      "freight_cents": 590,
+      "subtotal_cents": 7910,
+      "total_cents": 8500,
+      "treatment": "swapped",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "01182",
+          "qty": 1,
+          "unit_cents": 2340,
+          "amount_cents": 2340
+        },
+        {
+          "page": 1,
+          "sku": "01189",
+          "qty": 1,
+          "unit_cents": 4320,
+          "amount_cents": 4320
+        },
+        {
+          "page": 1,
+          "sku": "01196",
+          "qty": 2,
+          "unit_cents": 625,
+          "amount_cents": 1250
+        }
+      ]
+    },
+    {
+      "file": "d3b14a2d9b74.pdf",
+      "family": "driftglass",
+      "invoice": "001351",
+      "date": "2026-10-21",
+      "po": "004859",
+      "freight_cents": 0,
+      "subtotal_cents": 18135,
+      "total_cents": 18135,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "01741",
+          "qty": 2,
+          "unit_cents": 1475,
+          "amount_cents": 2950
+        },
+        {
+          "page": 1,
+          "sku": "01748",
+          "qty": 4,
+          "unit_cents": 3550,
+          "amount_cents": 14200
+        },
+        {
+          "page": 1,
+          "sku": "01755",
+          "qty": 1,
+          "unit_cents": 985,
+          "amount_cents": 985
+        }
+      ]
+    },
+    {
+      "file": "e88f82b66eae.pdf",
+      "family": "fern",
+      "invoice": "001143",
+      "date": "2026-09-02",
+      "po": "004587",
+      "freight_cents": 0,
+      "subtotal_cents": 12640,
+      "total_cents": 12640,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "01053",
+          "qty": 2,
+          "unit_cents": 1195,
+          "amount_cents": 2390
+        },
+        {
+          "page": 1,
+          "sku": "01060",
+          "qty": 3,
+          "unit_cents": 2075,
+          "amount_cents": 6225
+        },
+        {
+          "page": 1,
+          "sku": "01067",
+          "qty": 5,
+          "unit_cents": 805,
+          "amount_cents": 4025
+        }
+      ]
+    },
+    {
+      "file": "edaa1c9cef20.pdf",
+      "family": "driftglass",
+      "invoice": "001312",
+      "date": "2026-09-15",
+      "po": "004808",
+      "freight_cents": 0,
+      "subtotal_cents": 13110,
+      "total_cents": 13110,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "01612",
+          "qty": 2,
+          "unit_cents": 1395,
+          "amount_cents": 2790
+        },
+        {
+          "page": 1,
+          "sku": "01619",
+          "qty": 5,
+          "unit_cents": 1050,
+          "amount_cents": 5250
+        },
+        {
+          "page": 1,
+          "sku": "01626",
+          "qty": 6,
+          "unit_cents": 845,
+          "amount_cents": 5070
+        }
+      ]
+    },
+    {
+      "file": "fab5e656fad8.pdf",
+      "family": "spindle",
+      "invoice": "001247",
+      "date": "2026-09-23",
+      "po": "004723",
+      "freight_cents": 0,
+      "subtotal_cents": 30590,
+      "total_cents": 30590,
+      "treatment": "receipt",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "01397",
+          "qty": 8,
+          "unit_cents": 975,
+          "amount_cents": 7800
+        },
+        {
+          "page": 1,
+          "sku": "01404",
+          "qty": 12,
+          "unit_cents": 685,
+          "amount_cents": 8220
+        },
+        {
+          "page": 1,
+          "sku": "01411",
+          "qty": 2,
+          "unit_cents": 7285,
+          "amount_cents": 14570
+        }
+      ]
+    },
+    {
+      "file": "fb2e4037acbb.pdf",
+      "family": "fern",
+      "invoice": "001195",
+      "date": "2026-10-12",
+      "po": "004655",
+      "freight_cents": 0,
+      "subtotal_cents": 12355,
+      "total_cents": 12355,
+      "treatment": "clear",
+      "pages": 2,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "01225",
+          "qty": 7,
+          "unit_cents": 625,
+          "amount_cents": 4375
+        },
+        {
+          "page": 2,
+          "sku": "01232",
+          "qty": 3,
+          "unit_cents": 1410,
+          "amount_cents": 4230
+        },
+        {
+          "page": 2,
+          "sku": "01239",
+          "qty": 2,
+          "unit_cents": 1875,
+          "amount_cents": 3750
+        }
+      ]
+    }
+  ]
+}

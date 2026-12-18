@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "inputs": {
+    "docs/06c0ce309394.pdf": {
+      "sha256": "733bba77e35b7b958b57ae66019992d2bd791ca27b03f1e800479e8c471ce576",
+      "bytes": 180270
+    },
+    "docs/137f915a57dd.pdf": {
+      "sha256": "f105c5f017306280d0d6342f41044ab22cb6b5853c9bb4f44d13f412d9887c5d",
+      "bytes": 107748
+    },
+    "docs/343e8031eab9.pdf": {
+      "sha256": "8063edfd5084943f644836697af95cbd02697461f2aca0601efd42a36b5d5203",
+      "bytes": 107036
+    },
+    "docs/43290a887e9f.pdf": {
+      "sha256": "f105c5f017306280d0d6342f41044ab22cb6b5853c9bb4f44d13f412d9887c5d",
+      "bytes": 107748
+    },
+    "docs/4578fae6f905.pdf": {
+      "sha256": "502f792aa64b196102e599c7ca8ec035af41c3c76d364934fc85737f1bbfdab9",
+      "bytes": 181917
+    },
+    "docs/4cfe2ffb7417.pdf": {
+      "sha256": "48df4b848da3b5ab47e9a3c8a0bbb13d60e23a5cb7028766ee8b9ac54fa46183",
+      "bytes": 108845
+    },
+    "docs/55f52bf10229.pdf": {
+      "sha256": "84efb53f607afd5d3645d1e2c1924c185e9c3d31627c516d5e3d404d80612d3d",
+      "bytes": 107239
+    },
+    "docs/9e54fa20b06a.pdf": {
+      "sha256": "cffdb1d62d1a82051b2266ffc322d504d155a5db35b12c86cbf9578a1a7df265",
+      "bytes": 108999
+    },
+    "docs/a78a587f9649.pdf": {
+      "sha256": "a0384bbcbe3d647e16beed9f89fa39ee3df26b37a3f83abbdba5ea6f7e3dc8ad",
+      "bytes": 180693
+    },
+    "docs/aa69f18574ed.pdf": {
+      "sha256": "5ee7b5aca69324209ff1dffafbe9be3fffa22c4957e57d4b6bc9a0326264d6e2",
+      "bytes": 107716
+    },
+    "docs/c9bd7ce0f43d.pdf": {
+      "sha256": "b3141feede877c67f128e1571fc66a3db3705d7fc812f146b6b813af44048fcc",
+      "bytes": 108403
+    },
+    "docs/ec25b720af20.pdf": {
+      "sha256": "70062b6db455c7d1ccf33ac6a8de64cda6021550f5bc4bf36e1ddfcd58043e92",
+      "bytes": 107103
+    },
+    "docs/f012da908965.pdf": {
+      "sha256": "f6e2ef85d436c30ad26d9b799cd0782b36d2ecb5a8c5856a1d8f49a70df2fbfa",
+      "bytes": 108196
+    },
+    "orders.csv": {
+      "sha256": "3eddad8cf04d9b8390bc38ad4c9fea386059e4bfe1918f87ecbd3ab6cdfa8731",
+      "bytes": 745
+    },
+    "receipts.csv": {
+      "sha256": "89bafa6872ff96b5f4c44441acdbb382d676410a97c2e363ccf1db65700afa55",
+      "bytes": 565
+    }
+  },
+  "truth_sha256": "95c1e6683f2e0c97f94df9443ec9da64dcf7fe84f82bdf14c07760102fd73cde"
+}

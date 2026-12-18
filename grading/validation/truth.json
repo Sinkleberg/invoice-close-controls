@@ -1,0 +1,601 @@
+{
+  "schema": 1,
+  "documents": [
+    {
+      "family": "tamarack",
+      "file": "2ba0970b2b81.pdf",
+      "invoice": "004298",
+      "date": "2026-11-25",
+      "po": "006422",
+      "freight_cents": 0,
+      "subtotal_cents": 49115,
+      "total_cents": 49115,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "03318",
+          "qty": 2,
+          "unit_cents": 5675,
+          "amount_cents": 11350
+        },
+        {
+          "page": 1,
+          "sku": "03321",
+          "qty": 3,
+          "unit_cents": 9240,
+          "amount_cents": 27720
+        },
+        {
+          "page": 1,
+          "sku": "03324",
+          "qty": 7,
+          "unit_cents": 1435,
+          "amount_cents": 10045
+        }
+      ]
+    },
+    {
+      "family": "tamarack",
+      "file": "35205105d1d3.pdf",
+      "invoice": "004179",
+      "date": "2026-11-02",
+      "po": "006219",
+      "freight_cents": 945,
+      "subtotal_cents": 32828,
+      "total_cents": 33773,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "03101",
+          "qty": 2,
+          "unit_cents": 4099,
+          "amount_cents": 8198
+        },
+        {
+          "page": 1,
+          "sku": "03104",
+          "qty": 7,
+          "unit_cents": 805,
+          "amount_cents": 5635
+        },
+        {
+          "page": 1,
+          "sku": "03107",
+          "qty": 1,
+          "unit_cents": 18995,
+          "amount_cents": 18995
+        }
+      ]
+    },
+    {
+      "family": "tamarack",
+      "file": "38d72ca7f224.pdf",
+      "invoice": "004417",
+      "date": "2026-12-14",
+      "po": "006625",
+      "freight_cents": 0,
+      "subtotal_cents": 25768,
+      "total_cents": 25768,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "03535",
+          "qty": 4,
+          "unit_cents": 2854,
+          "amount_cents": 11416
+        },
+        {
+          "page": 1,
+          "sku": "03538",
+          "qty": 2,
+          "unit_cents": 5161,
+          "amount_cents": 10322
+        },
+        {
+          "page": 1,
+          "sku": "03541",
+          "qty": 1,
+          "unit_cents": 4030,
+          "amount_cents": 4030
+        }
+      ]
+    },
+    {
+      "family": "tamarack",
+      "file": "3d19fe431a90.pdf",
+      "invoice": "004281",
+      "date": "2026-11-21",
+      "po": "006393",
+      "freight_cents": 1530,
+      "subtotal_cents": 67270,
+      "total_cents": 68800,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "03287",
+          "qty": 9,
+          "unit_cents": 1725,
+          "amount_cents": 15525
+        },
+        {
+          "page": 1,
+          "sku": "03290",
+          "qty": 1,
+          "unit_cents": 47995,
+          "amount_cents": 47995
+        },
+        {
+          "page": 1,
+          "sku": "03293",
+          "qty": 6,
+          "unit_cents": 625,
+          "amount_cents": 3750
+        }
+      ]
+    },
+    {
+      "family": "tamarack",
+      "file": "4eba97d37b06.pdf",
+      "invoice": "004213",
+      "date": "2026-11-06",
+      "po": "006277",
+      "freight_cents": 0,
+      "subtotal_cents": 31112,
+      "total_cents": 31112,
+      "treatment": "cropped",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "03163",
+          "qty": 4,
+          "unit_cents": 2258,
+          "amount_cents": 9032
+        },
+        {
+          "page": 1,
+          "sku": "03166",
+          "qty": 3,
+          "unit_cents": 3785,
+          "amount_cents": null
+        },
+        {
+          "page": 1,
+          "sku": "03169",
+          "qty": 5,
+          "unit_cents": 2145,
+          "amount_cents": 10725
+        }
+      ]
+    },
+    {
+      "family": "tamarack",
+      "file": "51d045379205.pdf",
+      "invoice": "004366",
+      "date": "2026-12-07",
+      "po": "006538",
+      "freight_cents": 0,
+      "subtotal_cents": -9003,
+      "total_cents": -9003,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "03442",
+          "qty": -3,
+          "unit_cents": 1995,
+          "amount_cents": -5985
+        },
+        {
+          "page": 1,
+          "sku": "03445",
+          "qty": -4,
+          "unit_cents": 1007,
+          "amount_cents": -4028
+        },
+        {
+          "page": 1,
+          "sku": "03448",
+          "qty": 2,
+          "unit_cents": 505,
+          "amount_cents": 1010
+        }
+      ]
+    },
+    {
+      "family": "tamarack",
+      "file": "6cd9c68922dd.pdf",
+      "invoice": "004196",
+      "date": "2026-11-04",
+      "po": "006248",
+      "freight_cents": 0,
+      "subtotal_cents": -18410,
+      "total_cents": -18410,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "03132",
+          "qty": -4,
+          "unit_cents": 3420,
+          "amount_cents": -13680
+        },
+        {
+          "page": 1,
+          "sku": "03135",
+          "qty": 1,
+          "unit_cents": 895,
+          "amount_cents": 895
+        },
+        {
+          "page": 1,
+          "sku": "03138",
+          "qty": -3,
+          "unit_cents": 1875,
+          "amount_cents": -5625
+        }
+      ]
+    },
+    {
+      "family": "tamarack",
+      "file": "7bb86ac86044.pdf",
+      "invoice": "004315",
+      "date": "2026-12-01",
+      "po": "006451",
+      "freight_cents": 599,
+      "subtotal_cents": 12995,
+      "total_cents": 13594,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "03349",
+          "qty": 2,
+          "unit_cents": 895,
+          "amount_cents": 1790
+        },
+        {
+          "page": 1,
+          "sku": "03352",
+          "qty": 1,
+          "unit_cents": 6505,
+          "amount_cents": 6505
+        },
+        {
+          "page": 1,
+          "sku": "03355",
+          "qty": 4,
+          "unit_cents": 1175,
+          "amount_cents": 4700
+        }
+      ]
+    },
+    {
+      "family": "tamarack",
+      "file": "7be2949758e5.pdf",
+      "invoice": "004332",
+      "date": "2026-12-02",
+      "po": "006480",
+      "freight_cents": 925,
+      "subtotal_cents": 59698,
+      "total_cents": 60623,
+      "treatment": "clear",
+      "pages": 2,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "03380",
+          "qty": 7,
+          "unit_cents": 5920,
+          "amount_cents": 41440
+        },
+        {
+          "page": 1,
+          "sku": "03383",
+          "qty": 3,
+          "unit_cents": 836,
+          "amount_cents": 2508
+        },
+        {
+          "page": 2,
+          "sku": "03386",
+          "qty": 5,
+          "unit_cents": 3150,
+          "amount_cents": 15750
+        }
+      ]
+    },
+    {
+      "family": "tamarack",
+      "file": "85f1189088ae.pdf",
+      "invoice": "004230",
+      "date": "2026-11-09",
+      "po": "006306",
+      "freight_cents": 825,
+      "subtotal_cents": 114585,
+      "total_cents": 115410,
+      "treatment": "clear",
+      "pages": 2,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "03194",
+          "qty": 1,
+          "unit_cents": 101005,
+          "amount_cents": 101005
+        },
+        {
+          "page": 2,
+          "sku": "03197",
+          "qty": 8,
+          "unit_cents": 940,
+          "amount_cents": 7520
+        },
+        {
+          "page": 2,
+          "sku": "03200",
+          "qty": 3,
+          "unit_cents": 2020,
+          "amount_cents": 6060
+        }
+      ]
+    },
+    {
+      "family": "tamarack",
+      "file": "98f469f6841b.pdf",
+      "invoice": "004247",
+      "date": "2026-11-13",
+      "po": "006335",
+      "freight_cents": 0,
+      "subtotal_cents": 52360,
+      "total_cents": 52360,
+      "treatment": "receipt",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "03225",
+          "qty": 14,
+          "unit_cents": 635,
+          "amount_cents": 8890
+        },
+        {
+          "page": 1,
+          "sku": "03228",
+          "qty": 5,
+          "unit_cents": 6430,
+          "amount_cents": 32150
+        },
+        {
+          "page": 1,
+          "sku": "03231",
+          "qty": 2,
+          "unit_cents": 5660,
+          "amount_cents": 11320
+        }
+      ]
+    },
+    {
+      "family": "tamarack",
+      "file": "a8d87bb2823a.pdf",
+      "invoice": "004264",
+      "date": "2026-11-17",
+      "po": "006364",
+      "freight_cents": 0,
+      "subtotal_cents": 63849,
+      "total_cents": 63849,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "03256",
+          "qty": 8,
+          "unit_cents": 709,
+          "amount_cents": 5672
+        },
+        {
+          "page": 1,
+          "sku": "03259",
+          "qty": 3,
+          "unit_cents": 3059,
+          "amount_cents": 9177
+        },
+        {
+          "page": 1,
+          "sku": "03262",
+          "qty": 4,
+          "unit_cents": 12250,
+          "amount_cents": 49000
+        }
+      ]
+    },
+    {
+      "family": "tamarack",
+      "file": "ab219cafc7e5.pdf",
+      "invoice": "004434",
+      "date": "2026-12-17",
+      "po": "006654",
+      "freight_cents": 499,
+      "subtotal_cents": 59021,
+      "total_cents": 59520,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "03566",
+          "qty": 8,
+          "unit_cents": 4045,
+          "amount_cents": 32360
+        },
+        {
+          "page": 1,
+          "sku": "03569",
+          "qty": 7,
+          "unit_cents": 1527,
+          "amount_cents": 10689
+        },
+        {
+          "page": 1,
+          "sku": "03572",
+          "qty": 3,
+          "unit_cents": 5324,
+          "amount_cents": 15972
+        }
+      ]
+    },
+    {
+      "family": "tamarack",
+      "file": "c338725e2397.pdf",
+      "invoice": "004383",
+      "date": "2026-12-09",
+      "po": "006567",
+      "freight_cents": 1275,
+      "subtotal_cents": 54865,
+      "total_cents": 56140,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "03473",
+          "qty": 2,
+          "unit_cents": 2130,
+          "amount_cents": 4260
+        },
+        {
+          "page": 1,
+          "sku": "03476",
+          "qty": 13,
+          "unit_cents": 460,
+          "amount_cents": 5980
+        },
+        {
+          "page": 1,
+          "sku": "03479",
+          "qty": 3,
+          "unit_cents": 14875,
+          "amount_cents": 44625
+        }
+      ]
+    },
+    {
+      "family": "tamarack",
+      "file": "c891e4342582.pdf",
+      "invoice": "004281",
+      "date": "2026-11-21",
+      "po": "006393",
+      "freight_cents": 1530,
+      "subtotal_cents": 67270,
+      "total_cents": 68800,
+      "treatment": "duplicate",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "03287",
+          "qty": 9,
+          "unit_cents": 1725,
+          "amount_cents": 15525
+        },
+        {
+          "page": 1,
+          "sku": "03290",
+          "qty": 1,
+          "unit_cents": 47995,
+          "amount_cents": 47995
+        },
+        {
+          "page": 1,
+          "sku": "03293",
+          "qty": 6,
+          "unit_cents": 625,
+          "amount_cents": 3750
+        }
+      ],
+      "duplicate_of": "3d19fe431a90.pdf"
+    },
+    {
+      "family": "tamarack",
+      "file": "d8b952015a56.pdf",
+      "invoice": "004400",
+      "date": "2026-12-11",
+      "po": "006596",
+      "freight_cents": 650,
+      "subtotal_cents": 42698,
+      "total_cents": 43348,
+      "treatment": "cropped",
+      "pages": 2,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "03504",
+          "qty": 4,
+          "unit_cents": 2905,
+          "amount_cents": 11620
+        },
+        {
+          "page": 2,
+          "sku": "03507",
+          "qty": 2,
+          "unit_cents": 9820,
+          "amount_cents": 19640
+        },
+        {
+          "page": 2,
+          "sku": "03510",
+          "qty": 7,
+          "unit_cents": 1634,
+          "amount_cents": null
+        }
+      ]
+    },
+    {
+      "family": "tamarack",
+      "file": "ea7211859b33.pdf",
+      "invoice": "004349",
+      "date": "2026-12-04",
+      "po": "006509",
+      "freight_cents": 0,
+      "subtotal_cents": 20300,
+      "total_cents": 20300,
+      "treatment": "swapped",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "03411",
+          "qty": 1,
+          "unit_cents": 7460,
+          "amount_cents": 7460
+        },
+        {
+          "page": 1,
+          "sku": "03414",
+          "qty": 1,
+          "unit_cents": 9655,
+          "amount_cents": 9655
+        },
+        {
+          "page": 1,
+          "sku": "03417",
+          "qty": 7,
+          "unit_cents": 455,
+          "amount_cents": 3185
+        }
+      ]
+    }
+  ]
+}

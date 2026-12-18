@@ -1,0 +1,29 @@
+{
+  "source_sha256": {
+    "v1": {
+      "read_invoice.py": "ca4b19901b9211c9ced67f9d22dc92b829d42c72bba7b038e0cfee422a8bef33",
+      "invoice_close.py": "73ae790bee74cc63c0e5ed31f1e31a8b4d50231b7609818e34ddd3c65adc0db5"
+    },
+    "v2": {
+      "read_invoice.py": "e5746f5213e81cca2baf9764dd19a250374fdc90696d668065b89c61378160dd",
+      "invoice_close.py": "73ae790bee74cc63c0e5ed31f1e31a8b4d50231b7609818e34ddd3c65adc0db5"
+    },
+    "v3": {
+      "read_invoice.py": "7b0b1112d394029cde36cb8afd755c0f8a7286a3563fda1ec20c751f0e9e3a16",
+      "invoice_close.py": "73ae790bee74cc63c0e5ed31f1e31a8b4d50231b7609818e34ddd3c65adc0db5"
+    }
+  },
+  "frozen_utc": {
+    "v1": "2026-12-18T19:59:23.415560+00:00",
+    "v2": "2026-12-18T20:04:35.162892+00:00",
+    "v3": "2026-12-18T20:08:55.432713+00:00"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "pdfplumber": "0.11.9",
+    "pdftoppm_exe_sha256": "c8fd10ff6a3874d352d9050fd27d3abc54378cd4951d3019cc17f2e45b160f51",
+    "tesseract_exe_sha256": "ccd044d6cf16eaaad151260e1fcc5e3e1504cd1b8644e940b4f7ae3e315dd0d3"
+  }
+}

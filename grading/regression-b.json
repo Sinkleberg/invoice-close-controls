@@ -1,0 +1,137 @@
+{
+  "prediction_sha256": "ddb912d90352c2c20027ffd639aaca5ab18d3d436104067d4751ffa3e8c2e425",
+  "contract_pass": false,
+  "documents": 17,
+  "printed_rows": 51,
+  "predicted_rows": 51,
+  "source_pages": 20,
+  "mapped_pages": 20,
+  "fully_correct_clear_invoices": 10,
+  "families": {
+    "tamarack": {
+      "eligible": 36,
+      "correct_clear": 30,
+      "eligible_clear_rate": 0.833333,
+      "target_met": false,
+      "expected_hold": 15,
+      "correct_hold": 12
+    }
+  },
+  "false_clears": [],
+  "false_holds": [
+    [
+      "35205105d1d3.pdf",
+      "1",
+      "03101"
+    ],
+    [
+      "35205105d1d3.pdf",
+      "1",
+      "03104"
+    ],
+    [
+      "35205105d1d3.pdf",
+      "1",
+      "03107"
+    ],
+    [
+      "85f1189088ae.pdf",
+      "1",
+      "03194"
+    ],
+    [
+      "85f1189088ae.pdf",
+      "2",
+      "03197"
+    ],
+    [
+      "85f1189088ae.pdf",
+      "2",
+      "03200"
+    ]
+  ],
+  "hold_errors": [
+    {
+      "key": [
+        "4eba97d37b06.pdf",
+        "1",
+        "03163"
+      ],
+      "field_differences": {
+        "total_cents": {
+          "expected": "31112",
+          "predicted": ""
+        }
+      },
+      "reason_missing": false
+    },
+    {
+      "key": [
+        "4eba97d37b06.pdf",
+        "1",
+        "03166"
+      ],
+      "field_differences": {
+        "total_cents": {
+          "expected": "31112",
+          "predicted": ""
+        }
+      },
+      "reason_missing": false
+    },
+    {
+      "key": [
+        "4eba97d37b06.pdf",
+        "1",
+        "03169"
+      ],
+      "field_differences": {
+        "total_cents": {
+          "expected": "31112",
+          "predicted": ""
+        }
+      },
+      "reason_missing": false
+    }
+  ],
+  "missing_rows": [],
+  "extra_rows": [],
+  "duplicate_rows": [],
+  "missing_pages": [],
+  "missing_unreadable_page_records": [],
+  "invalid_statuses": [],
+  "partial_accept_invoices": [],
+  "period_accounting": {
+    "2026-11": {
+      "expected": {
+        "invoices": 6,
+        "subtotal_cents": 309237,
+        "freight_cents": 3300,
+        "total_cents": 312537
+      },
+      "posted": {
+        "invoices": 4,
+        "subtotal_cents": 161824,
+        "freight_cents": 1530,
+        "total_cents": 163354
+      },
+      "match": false
+    },
+    "2026-12": {
+      "expected": {
+        "invoices": 6,
+        "subtotal_cents": 203344,
+        "freight_cents": 3298,
+        "total_cents": 206642
+      },
+      "posted": {
+        "invoices": 6,
+        "subtotal_cents": 203344,
+        "freight_cents": 3298,
+        "total_cents": 206642
+      },
+      "match": true
+    }
+  },
+  "accounting_errors": []
+}

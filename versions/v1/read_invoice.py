@@ -1,0 +1,414 @@
+"""Position-aware invoice reading for the printed demo contract."""
+
+from collections import Counter
+from dataclasses import dataclass
+from datetime import date
+import csv
+import io
+import math
+import os
+from pathlib import Path
+import re
+from statistics import median
+import subprocess
+
+import numpy as np
+from PIL import Image, ImageOps
+
+LABELS = ("invoice", "date", "po", "subtotal", "freight", "total")
+COLUMNS = ("sku", "qty", "price", "amount")
+PDF_ID = r"[0-9]{6}"
+SKU = r"[0-9]{5}"
+DIGITS = r"-?[0-9]{1,7}"
+MONEY = r"(-?)([0-9]{1,10})\.([0-9]{2})"
+CONFIDENCE = 58
+META_CONFIDENCE = 72
+DPI = 250
+
+
+@dataclass(frozen=True)
+class Word:
+    text: str
+    x0: float
+    top: float
+    x1: float
+    bottom: float
+    confidence: float = 100
+
+    @property
+    def center(self):
+        return (self.top + self.bottom) / 2
+
+    @property
+    def height(self):
+        return self.bottom - self.top
+
+
+def amount_value(value):
+    match = re.fullmatch(MONEY, value)
+    if not match:
+        return None
+    sign, digits, cents = match.groups()
+    return (-1 if sign else 1) * (int(digits) * 100 + int(cents))
+
+
+def text_of(words):
+    return " ".join(word.text for word in words)
+
+
+def confidence(words, cutoff):
+    return bool(words) and min(w.confidence for w in words) >= cutoff
+
+
+def box(words):
+    return [round(value, 2) for value in (min(w.x0 for w in words), min(w.top for w in words),
+                                         max(w.x1 for w in words), max(w.bottom for w in words))]
+
+
+def rows_of(words):
+    lines = []
+    for word in sorted(words, key=lambda item: item.center):
+        if lines:
+            group = lines[-1]
+            baseline = median(item.center for item in group)
+            height = median(item.height for item in group)
+            if abs(baseline - word.center) <= max(2, max(height, word.height) * .48):
+                group.append(word)
+                continue
+        lines.append([word])
+    return [sorted(line, key=lambda item: item.x0) for line in lines]
+
+
+def pdf_words(page):
+    return [Word(w["text"], w["x0"], w["top"], w["x1"], w["bottom"])
+            for w in page.extract_words(x_tolerance=2, y_tolerance=3, return_chars=False)]
+
+
+def deskew(image):
+    gray = ImageOps.grayscale(image)
+    width = 580
+    preview = gray.resize((width, round(gray.height * width / gray.width)), Image.Resampling.BILINEAR)
+    edges = np.abs(np.diff(np.asarray(preview, dtype=np.int16), axis=0))
+    y, x = np.nonzero(edges > 22)
+    if not len(y):
+        return gray, 0.0
+    weights = edges[y, x]
+    relative_x = x - width / 2
+
+    def score(angle):
+        projected = np.rint(y - math.tan(math.radians(angle)) * relative_x).astype(int) + 50
+        return float(np.square(np.bincount(projected, weights=weights)).sum())
+
+    angle = max((quarter / 4 for quarter in range(-16, 17)), key=lambda value: (score(value), -abs(value)))
+    return gray.rotate(angle, fillcolor=255, resample=Image.Resampling.BICUBIC), angle
+
+
+def ocr_words(pixels, tesseract, numeric=False, psm=6):
+    compressed = io.BytesIO()
+    pixels.save(compressed, format="PNG")
+    model = ["--psm", str(psm)]
+    if numeric:
+        model += ["-c", "tessedit_char_whitelist=0123456789.-"]
+    process = subprocess.run([tesseract, "stdin", "stdout", "--dpi", str(DPI), "-l", "eng", *model, "tsv"],
+                             input=compressed.getvalue(), capture_output=True, timeout=35, check=True,
+                             env={**os.environ, "OMP_THREAD_LIMIT": "1"})
+    words = []
+    for row in csv.DictReader(io.StringIO(process.stdout.decode("utf8")), delimiter="\t", quoting=csv.QUOTE_NONE):
+        if row["level"] != "5" or not row.get("text", "").strip():
+            continue
+        left, top, width, height = (int(row[key]) for key in ("left", "top", "width", "height"))
+        words.append(Word(row["text"].strip(), left, top, left + width, top + height, float(row["conf"])))
+    return words
+
+
+def scan_words(page_path, tesseract):
+    with Image.open(page_path) as raster:
+        pixels, angle = deskew(raster)
+    words = ocr_words(pixels, tesseract)
+    cells = scan_table_cells(pixels, words, tesseract)
+    return words, angle, cells
+
+
+def label_row(line):
+    raw = text_of(line)
+    found = re.match(r"^(invoice|date|po|subtotal|freight|total)(?=\s|:|;|$)\s*[:;]?\s*(.*)$", raw, re.I)
+    if not found:
+        return None
+    key, value = found.groups()
+    key = key.lower()
+    # A title such as "Invoice summary" is allowed. Labelled numeric or empty fields are not optional.
+    if not re.search(r"[:;]", raw[:len(key) + 3]) and value and not re.search(r"[0-9]", value):
+        return None
+    colon = line[0].text.find(":")
+    tail = line if colon >= 0 and colon < len(line[0].text) - 1 else line[1:]
+    tail = [word for word in tail if word.text not in {":", ";"}]
+    if key in {"invoice", "po"}:
+        parsed = value if re.fullmatch(PDF_ID, value) and (key != "invoice" or value.startswith("0")) else None
+    elif key == "date":
+        try:
+            parsed = date.fromisoformat(value).isoformat() if re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", value) else None
+        except ValueError:
+            parsed = None
+    else:
+        parsed = amount_value(value)
+    return key, parsed if confidence(tail, META_CONFIDENCE if key in {"invoice", "date", "po"} else CONFIDENCE) else None
+
+
+def table_header(line):
+    names = [word.text.lower().strip(":") for word in line]
+    if tuple(names) == COLUMNS:
+        return [(word.x0 + word.x1) / 2 for word in line]
+    return None
+
+
+def cell_words(line, headers):
+    cells = [[] for _ in COLUMNS]
+    boundaries = [(a + b) / 2 for a, b in zip(headers, headers[1:])]
+    for word in line:
+        column = sum((word.x0 + word.x1) / 2 > edge for edge in boundaries)
+        cells[column].append(word)
+    return cells
+
+
+def looks_like_item(cells):
+    sku, _, _, _ = values = [text_of(words) for words in cells]
+    return bool(re.search(r"[0-9]", sku) and re.fullmatch(r"[0-9OIl|? .-]{3,9}", sku)
+                or sum(bool(re.search(r"[0-9]", value)) for value in values[1:]) >= 2
+                and any(re.search(r"[0-9]\.", value) for value in values[2:]))
+
+
+def value_of(index, words):
+    value = text_of(words)
+    if index == 0:
+        return value if re.fullmatch(SKU, value) else None
+    value = re.sub(r"^-\s+(?=[0-9])", "-", value)
+    if index == 1:
+        return int(value) if re.fullmatch(DIGITS, value) else None
+    return amount_value(value)
+
+
+def choose_value(index, words, alternatives, zeros=()):
+    observed = [(value_of(index, sample), min((word.confidence for word in sample), default=0))
+                for sample in [words, *alternatives]]
+    valid = [(value, conf) for value, conf in observed if value is not None]
+    if index == 0 and zeros and not any(conf >= 85 and any(value[pos] != "0" for pos in zeros)
+                                       for value, conf in valid):
+        valid = [("".join("0" if pos in zeros else digit for pos, digit in enumerate(value)), conf)
+                 for value, conf in valid]
+        # A long OCR word score also penalizes its slashed zeros. Require two
+        # complete digit strings to agree after confirming the actual slash glyphs.
+        if len(valid) >= 2 and len({value for value, _ in valid}) == 1 and max(conf for _, conf in valid) >= 40:
+            return valid[0][0]
+    if not valid:
+        return None
+    certain = {value for value, conf in valid if conf >= 85}
+    if len(certain) > 1:
+        return None
+    votes = Counter(value for value, conf in valid if conf >= 34)
+    if certain:
+        (choice,) = certain
+        if any(other != choice and count >= 2 for other, count in votes.items()):
+            return None
+        return choice
+    if not votes:
+        return None
+    choice, count = votes.most_common(1)[0]
+    if count >= 2 and sum(votes.values()) == count and any(value == choice and conf >= 54 for value, conf in valid):
+        return choice
+    if len(observed) == 1 and observed[0][1] >= CONFIDENCE:
+        return observed[0][0]
+    return None
+
+
+def slashed_zero_positions(tile):
+    def has_slash(ink):
+        height, width = ink.shape
+        if not 0.52 < width / height < 0.88:
+            return False
+        remaining = set(map(tuple, np.argwhere(~ink)))
+        holes = []
+        while remaining:
+            group = [remaining.pop()]
+            for y, x in group:
+                for neighbor in ((y - 1, x), (y + 1, x), (y, x - 1), (y, x + 1)):
+                    if neighbor in remaining:
+                        remaining.remove(neighbor)
+                        group.append(neighbor)
+            if (len(group) > height * width * .065
+                    and all(0 < y < height - 1 and 0 < x < width - 1 for y, x in group)):
+                y, x = np.asarray(group).mean(axis=0)
+                holes.append((y / height, x / width, len(group)))
+        if len(holes) != 2:
+            return False
+        first, second = sorted(holes)
+        return (.29 < second[0] - first[0] < .46 and .095 < abs(second[1] - first[1]) < .26
+                and min(first[2], second[2]) / max(first[2], second[2]) > .70)
+
+    matches = []
+    pixels = np.asarray(tile)
+    for threshold in (135, 162):
+        ink = pixels < threshold
+        columns = ink.sum(axis=0) >= 2
+        bounds = np.flatnonzero(np.diff(np.r_[False, columns, False]))
+        runs = [(a, b) for a, b in zip(bounds[::2], bounds[1::2]) if b - a >= 3]
+        if len(runs) != 5:
+            return []
+        recognized = []
+        for index, (left, right) in enumerate(runs):
+            glyph = ink[:, left:right]
+            occupied = np.flatnonzero(glyph.any(axis=1))
+            if len(occupied) and has_slash(glyph[occupied[0]:occupied[-1] + 1]):
+                recognized.append(index)
+        matches.append(set(recognized))
+    return sorted(set.intersection(*matches))
+
+
+def scan_table_cells(pixels, words, tesseract):
+    segments = []
+    headers = None
+    for index, line in enumerate(rows_of(words), 1):
+        label = label_row(line)
+        if label and label[0] in {"subtotal", "freight", "total"}:
+            break
+        header = table_header(line)
+        if header:
+            headers = header
+            continue
+        if headers is None:
+            continue
+        cells = cell_words(line, headers)
+        if not looks_like_item(cells):
+            continue
+        _, top, _, bottom = box(line)
+        margin = .28 * (bottom - top)
+        glyph_height = median(word.height for word in line)
+        outer = (max(0, headers[0] - 3.6 * glyph_height),
+                 min(pixels.width, headers[-1] + 11 * glyph_height))
+        boundaries = [outer[0], *((x + y) / 2 for x, y in zip(headers, headers[1:])), outer[1]]
+        for column, (a, b) in enumerate(zip(boundaries, boundaries[1:])):
+            # Re-read the full printed cell, including any part omitted by general OCR.
+            region = (int(a), max(0, int(top - margin)), int(b), min(pixels.height, int(bottom + margin)))
+            tile = pixels.crop(region)
+            tight = ImageOps.invert(tile).point(lambda value: 255 if value > 95 else 0).getbbox()
+            if tight:
+                tile = tile.crop(tight)
+                segments.append((index, column, tile, cells[column]))
+
+    if not segments:
+        return {}
+    stride = 76
+    strip = Image.new("L", (358, stride * len(segments)), 255)
+    for slot, (_, _, tile, _) in enumerate(segments):
+        tile.thumbnail((306, 47), Image.Resampling.LANCZOS)
+        tile = tile.point(lambda value: 255 if value >= 145 else 0)
+        strip.paste(tile, (26, slot * stride + (stride - tile.height) // 2))
+    found = {}
+    for word in ocr_words(strip, tesseract, numeric=True):
+        slot = int(word.center // stride)
+        if slot < len(segments):
+            index, column, _, _ = segments[slot]
+            found.setdefault(index, {}).setdefault(column, []).append(word)
+    alternatives = {}
+    for index, column, tile, primary in segments:
+        reread = found.get(index, {}).get(column, [])
+        variants = [reread] if reread else []
+        primary_value = value_of(column, primary)
+        if not (primary_value is not None and primary_value == value_of(column, reread)
+                and confidence(primary, 75) and confidence(reread, 55)):
+            binary = ImageOps.expand(tile.point(lambda value: 255 if value >= 145 else 0), border=14, fill=255)
+            gray = ImageOps.expand(tile, border=14, fill=255)
+            variants.extend([ocr_words(binary, tesseract, numeric=True, psm=7),
+                             ocr_words(gray, tesseract, numeric=True, psm=8)])
+        zeros = slashed_zero_positions(tile) if column == 0 else []
+        alternatives.setdefault(index, {})[column] = (variants, zeros)
+    return alternatives
+
+
+def read_cells(line, headers, targeted):
+    cells = cell_words(line, headers)
+    if not looks_like_item(cells):
+        return None
+    picks = [choose_value(index, words, *targeted.get(index, ([], []))) for index, words in enumerate(cells)]
+    return dict(zip(("sku", "qty", "unit_cents", "amount_cents"), picks))
+
+
+def parse_page(words, numeric_cells=None):
+    lines = rows_of(words)
+    fields = {}
+    issues = []
+    items = []
+    raw = []
+    columns = None
+    total_section = False
+    for index, line in enumerate(lines, 1):
+        raw.append({"line": index, "text": text_of(line), "box": box(line),
+                    "word_confidence": [round(word.confidence, 2) for word in line]})
+        label = label_row(line)
+        if label:
+            key, value = label
+            if key in fields:
+                issues.append(f"repeated_{key}")
+            else:
+                fields[key] = value
+            if key in {"subtotal", "freight", "total"}:
+                total_section = True
+            continue
+        header = table_header(line)
+        if header:
+            if columns:
+                issues.append("repeated_table_header")
+            columns = header
+            continue
+        if columns and not total_section:
+            targeted = (numeric_cells or {}).get(index, {})
+            if targeted:
+                raw[-1]["numeric_reread"] = {
+                    COLUMNS[column]: {"samples": [{"text": text_of(sample),
+                                                  "word_confidence": [round(w.confidence, 2) for w in sample]}
+                                                 for sample in variants],
+                                      "slashed_zero_positions": zeros}
+                    for column, (variants, zeros) in sorted(targeted.items())
+                }
+            item = read_cells(line, columns, targeted)
+            if item is not None:
+                items.append({**item, "line": index, "box": raw[-1]["box"], "text": raw[-1]["text"]})
+
+    for key in ("invoice", "date", "po"):
+        if fields.get(key) is None:
+            issues.append(f"{key}_unreadable")
+    if not columns:
+        issues.append("table_header_unreadable")
+    if not items:
+        issues.append("items_unreadable")
+    return {"fields": fields, "items": items, "raw_lines": raw, "issues": issues}
+
+
+def parse_document(path, scratch, renderer, tesseract):
+    import pdfplumber
+
+    with pdfplumber.open(path) as pdf:
+        if not 1 <= len(pdf.pages) <= 40:
+            raise ValueError("Expected 1 to 40 pages per invoice")
+        for page in pdf.pages:
+            words = pdf_words(page)
+            width, height = float(page.width), float(page.height)
+            if max(width, height) > 1440 or min(width, height) < 100:
+                raise ValueError("Unsupported source page dimensions")
+            numeric_cells = None
+            if len(words) >= 8:
+                mode = "selectable_text"
+                coordinate_space = {"unit": "pdf_point", "width": width, "height": height}
+            else:
+                prefix = scratch / "page"
+                subprocess.run([renderer, "-f", str(page.page_number), "-l", str(page.page_number),
+                                "-singlefile", "-r", str(DPI), "-gray", "-png", str(path), str(prefix)],
+                               capture_output=True, timeout=40, check=True)
+                page_path = prefix.with_suffix(".png")
+                words, angle, numeric_cells = scan_words(page_path, tesseract)
+                with Image.open(page_path) as rendered:
+                    width, height = rendered.size
+                page_path.unlink()
+                mode = "pixel_ocr"
+                coordinate_space = {"unit": "deskewed_pixel", "width": width, "height": height,
+                                    "dpi": DPI, "rotation_degrees": angle}
+            yield {"page": page.page_number, "mode": mode, "coordinate_space": coordinate_space, **parse_page(words, numeric_cells)}

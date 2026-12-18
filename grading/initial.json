@@ -1,0 +1,95 @@
+{
+  "prediction_sha256": "a15b114127b5bff6ef5861dcd967938f25d0fdf3350f709d214a54a3b3dadc63",
+  "contract_pass": false,
+  "documents": 19,
+  "printed_rows": 57,
+  "predicted_rows": 57,
+  "source_pages": 22,
+  "mapped_pages": 22,
+  "fully_correct_clear_invoices": 14,
+  "families": {
+    "driftglass": {
+      "eligible": 15,
+      "correct_clear": 12,
+      "eligible_clear_rate": 0.8,
+      "target_met": false,
+      "expected_hold": 3,
+      "correct_hold": 3
+    },
+    "fern": {
+      "eligible": 15,
+      "correct_clear": 15,
+      "eligible_clear_rate": 1.0,
+      "target_met": true,
+      "expected_hold": 3,
+      "correct_hold": 3
+    },
+    "spindle": {
+      "eligible": 15,
+      "correct_clear": 15,
+      "eligible_clear_rate": 1.0,
+      "target_met": true,
+      "expected_hold": 6,
+      "correct_hold": 6
+    }
+  },
+  "false_clears": [],
+  "false_holds": [
+    [
+      "51d22c09b503.pdf",
+      "1",
+      "01784"
+    ],
+    [
+      "51d22c09b503.pdf",
+      "1",
+      "01791"
+    ],
+    [
+      "51d22c09b503.pdf",
+      "1",
+      "01798"
+    ]
+  ],
+  "hold_errors": [],
+  "missing_rows": [],
+  "extra_rows": [],
+  "duplicate_rows": [],
+  "missing_pages": [],
+  "missing_unreadable_page_records": [],
+  "invalid_statuses": [],
+  "partial_accept_invoices": [],
+  "period_accounting": {
+    "2026-09": {
+      "expected": {
+        "invoices": 7,
+        "subtotal_cents": 79134,
+        "freight_cents": 1600,
+        "total_cents": 80734
+      },
+      "posted": {
+        "invoices": 7,
+        "subtotal_cents": 79134,
+        "freight_cents": 1600,
+        "total_cents": 80734
+      },
+      "match": true
+    },
+    "2026-10": {
+      "expected": {
+        "invoices": 8,
+        "subtotal_cents": 139779,
+        "freight_cents": 1360,
+        "total_cents": 141139
+      },
+      "posted": {
+        "invoices": 7,
+        "subtotal_cents": 114024,
+        "freight_cents": 825,
+        "total_cents": 114849
+      },
+      "match": false
+    }
+  },
+  "accounting_errors": []
+}

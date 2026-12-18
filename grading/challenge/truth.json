@@ -1,0 +1,461 @@
+{
+  "schema": 1,
+  "documents": [
+    {
+      "family": "balsam",
+      "file": "06c0ce309394.pdf",
+      "invoice": "007324",
+      "date": "2026-08-15",
+      "po": "008488",
+      "freight_cents": 710,
+      "subtotal_cents": 27091,
+      "total_cents": 27801,
+      "treatment": "cropped",
+      "pages": 2,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "05662",
+          "qty": 2,
+          "unit_cents": 2158,
+          "amount_cents": 4316
+        },
+        {
+          "page": 1,
+          "sku": "05673",
+          "qty": 3,
+          "unit_cents": 3705,
+          "amount_cents": null
+        },
+        {
+          "page": 2,
+          "sku": "05684",
+          "qty": 4,
+          "unit_cents": 2915,
+          "amount_cents": 11660
+        }
+      ]
+    },
+    {
+      "family": "balsam",
+      "file": "137f915a57dd.pdf",
+      "invoice": "007248",
+      "date": "2026-07-24",
+      "po": "008436",
+      "freight_cents": 815,
+      "subtotal_cents": 23323,
+      "total_cents": 24138,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "05506",
+          "qty": 9,
+          "unit_cents": 1245,
+          "amount_cents": 11205
+        },
+        {
+          "page": 1,
+          "sku": "05517",
+          "qty": 1,
+          "unit_cents": 6525,
+          "amount_cents": 6525
+        },
+        {
+          "page": 1,
+          "sku": "05528",
+          "qty": 7,
+          "unit_cents": 799,
+          "amount_cents": 5593
+        }
+      ]
+    },
+    {
+      "family": "balsam",
+      "file": "343e8031eab9.pdf",
+      "invoice": "007210",
+      "date": "2026-07-14",
+      "po": "008410",
+      "freight_cents": 0,
+      "subtotal_cents": -24205,
+      "total_cents": -24205,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "05428",
+          "qty": -4,
+          "unit_cents": 6230,
+          "amount_cents": -24920
+        },
+        {
+          "page": 1,
+          "sku": "05439",
+          "qty": -1,
+          "unit_cents": 1970,
+          "amount_cents": -1970
+        },
+        {
+          "page": 1,
+          "sku": "05450",
+          "qty": 3,
+          "unit_cents": 895,
+          "amount_cents": 2685
+        }
+      ]
+    },
+    {
+      "family": "balsam",
+      "file": "43290a887e9f.pdf",
+      "invoice": "007248",
+      "date": "2026-07-24",
+      "po": "008436",
+      "freight_cents": 815,
+      "subtotal_cents": 23323,
+      "total_cents": 24138,
+      "treatment": "duplicate",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "05506",
+          "qty": 9,
+          "unit_cents": 1245,
+          "amount_cents": 11205
+        },
+        {
+          "page": 1,
+          "sku": "05517",
+          "qty": 1,
+          "unit_cents": 6525,
+          "amount_cents": 6525
+        },
+        {
+          "page": 1,
+          "sku": "05528",
+          "qty": 7,
+          "unit_cents": 799,
+          "amount_cents": 5593
+        }
+      ],
+      "duplicate_of": "137f915a57dd.pdf"
+    },
+    {
+      "family": "balsam",
+      "file": "4578fae6f905.pdf",
+      "invoice": "007191",
+      "date": "2026-07-10",
+      "po": "008397",
+      "freight_cents": 425,
+      "subtotal_cents": 60850,
+      "total_cents": 61275,
+      "treatment": "clear",
+      "pages": 2,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "05389",
+          "qty": 5,
+          "unit_cents": 2060,
+          "amount_cents": 10300
+        },
+        {
+          "page": 1,
+          "sku": "05400",
+          "qty": 3,
+          "unit_cents": 4085,
+          "amount_cents": 12255
+        },
+        {
+          "page": 2,
+          "sku": "05411",
+          "qty": 1,
+          "unit_cents": 38295,
+          "amount_cents": 38295
+        }
+      ]
+    },
+    {
+      "family": "balsam",
+      "file": "4cfe2ffb7417.pdf",
+      "invoice": "007267",
+      "date": "2026-08-04",
+      "po": "008449",
+      "freight_cents": 0,
+      "subtotal_cents": 25600,
+      "total_cents": 25600,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "05545",
+          "qty": 2,
+          "unit_cents": 6615,
+          "amount_cents": 13230
+        },
+        {
+          "page": 1,
+          "sku": "05556",
+          "qty": 6,
+          "unit_cents": 1255,
+          "amount_cents": 7530
+        },
+        {
+          "page": 1,
+          "sku": "05567",
+          "qty": 2,
+          "unit_cents": 2420,
+          "amount_cents": 4840
+        }
+      ]
+    },
+    {
+      "family": "balsam",
+      "file": "55f52bf10229.pdf",
+      "invoice": "007153",
+      "date": "2026-07-03",
+      "po": "008371",
+      "freight_cents": 975,
+      "subtotal_cents": 19085,
+      "total_cents": 20060,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "05311",
+          "qty": 3,
+          "unit_cents": 1865,
+          "amount_cents": 5595
+        },
+        {
+          "page": 1,
+          "sku": "05322",
+          "qty": 2,
+          "unit_cents": 3770,
+          "amount_cents": 7540
+        },
+        {
+          "page": 1,
+          "sku": "05333",
+          "qty": 5,
+          "unit_cents": 1190,
+          "amount_cents": 5950
+        }
+      ]
+    },
+    {
+      "family": "balsam",
+      "file": "9e54fa20b06a.pdf",
+      "invoice": "007286",
+      "date": "2026-08-07",
+      "po": "008462",
+      "freight_cents": 365,
+      "subtotal_cents": 28895,
+      "total_cents": 29260,
+      "treatment": "swapped",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "05584",
+          "qty": 1,
+          "unit_cents": 6230,
+          "amount_cents": 6230
+        },
+        {
+          "page": 1,
+          "sku": "05595",
+          "qty": 1,
+          "unit_cents": 9795,
+          "amount_cents": 9795
+        },
+        {
+          "page": 1,
+          "sku": "05606",
+          "qty": 3,
+          "unit_cents": 4290,
+          "amount_cents": 12870
+        }
+      ]
+    },
+    {
+      "family": "balsam",
+      "file": "a78a587f9649.pdf",
+      "invoice": "007305",
+      "date": "2026-08-12",
+      "po": "008475",
+      "freight_cents": 1475,
+      "subtotal_cents": 19135,
+      "total_cents": 20610,
+      "treatment": "clear",
+      "pages": 2,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "05623",
+          "qty": 4,
+          "unit_cents": 1855,
+          "amount_cents": 7420
+        },
+        {
+          "page": 2,
+          "sku": "05634",
+          "qty": 1,
+          "unit_cents": 9630,
+          "amount_cents": 9630
+        },
+        {
+          "page": 2,
+          "sku": "05645",
+          "qty": 3,
+          "unit_cents": 695,
+          "amount_cents": 2085
+        }
+      ]
+    },
+    {
+      "family": "balsam",
+      "file": "aa69f18574ed.pdf",
+      "invoice": "007343",
+      "date": "2026-08-21",
+      "po": "008501",
+      "freight_cents": 1650,
+      "subtotal_cents": 52780,
+      "total_cents": 54430,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "05701",
+          "qty": 12,
+          "unit_cents": 1545,
+          "amount_cents": 18540
+        },
+        {
+          "page": 1,
+          "sku": "05712",
+          "qty": 1,
+          "unit_cents": 26130,
+          "amount_cents": 26130
+        },
+        {
+          "page": 1,
+          "sku": "05723",
+          "qty": 2,
+          "unit_cents": 4055,
+          "amount_cents": 8110
+        }
+      ]
+    },
+    {
+      "family": "balsam",
+      "file": "c9bd7ce0f43d.pdf",
+      "invoice": "007229",
+      "date": "2026-07-20",
+      "po": "008423",
+      "freight_cents": 0,
+      "subtotal_cents": 38475,
+      "total_cents": 38475,
+      "treatment": "receipt",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "05467",
+          "qty": 8,
+          "unit_cents": 925,
+          "amount_cents": 7400
+        },
+        {
+          "page": 1,
+          "sku": "05478",
+          "qty": 3,
+          "unit_cents": 3355,
+          "amount_cents": 10065
+        },
+        {
+          "page": 1,
+          "sku": "05489",
+          "qty": 2,
+          "unit_cents": 10505,
+          "amount_cents": 21010
+        }
+      ]
+    },
+    {
+      "family": "balsam",
+      "file": "ec25b720af20.pdf",
+      "invoice": "007172",
+      "date": "2026-07-06",
+      "po": "008384",
+      "freight_cents": 0,
+      "subtotal_cents": 35716,
+      "total_cents": 35716,
+      "treatment": "cropped",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "05350",
+          "qty": 3,
+          "unit_cents": 4285,
+          "amount_cents": null
+        },
+        {
+          "page": 1,
+          "sku": "05361",
+          "qty": 2,
+          "unit_cents": 9140,
+          "amount_cents": 18280
+        },
+        {
+          "page": 1,
+          "sku": "05372",
+          "qty": 9,
+          "unit_cents": 509,
+          "amount_cents": 4581
+        }
+      ]
+    },
+    {
+      "family": "balsam",
+      "file": "f012da908965.pdf",
+      "invoice": "007362",
+      "date": "2026-08-26",
+      "po": "008514",
+      "freight_cents": 0,
+      "subtotal_cents": -43019,
+      "total_cents": -43019,
+      "treatment": "clear",
+      "pages": 1,
+      "lines": [
+        {
+          "page": 1,
+          "sku": "05740",
+          "qty": -1,
+          "unit_cents": 29140,
+          "amount_cents": -29140
+        },
+        {
+          "page": 1,
+          "sku": "05751",
+          "qty": 2,
+          "unit_cents": 994,
+          "amount_cents": 1988
+        },
+        {
+          "page": 1,
+          "sku": "05762",
+          "qty": -3,
+          "unit_cents": 5289,
+          "amount_cents": -15867
+        }
+      ]
+    }
+  ]
+}

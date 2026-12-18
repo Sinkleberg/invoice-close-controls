@@ -1,0 +1,479 @@
+{
+  "prediction_sha256": "065962325e64ccde2aaefa6adffd343f37f5c7059a289719e3bd83ee3328e71e",
+  "contract_pass": false,
+  "documents": 17,
+  "printed_rows": 51,
+  "predicted_rows": 50,
+  "source_pages": 20,
+  "mapped_pages": 18,
+  "fully_correct_clear_invoices": 0,
+  "families": {
+    "tamarack": {
+      "eligible": 36,
+      "correct_clear": 0,
+      "eligible_clear_rate": 0.0,
+      "target_met": false,
+      "expected_hold": 15,
+      "correct_hold": 0
+    }
+  },
+  "false_clears": [],
+  "false_holds": [
+    [
+      "2ba0970b2b81.pdf",
+      "1",
+      "03318"
+    ],
+    [
+      "2ba0970b2b81.pdf",
+      "1",
+      "03321"
+    ],
+    [
+      "2ba0970b2b81.pdf",
+      "1",
+      "03324"
+    ],
+    [
+      "35205105d1d3.pdf",
+      "1",
+      "03101"
+    ],
+    [
+      "35205105d1d3.pdf",
+      "1",
+      "03104"
+    ],
+    [
+      "35205105d1d3.pdf",
+      "1",
+      "03107"
+    ],
+    [
+      "38d72ca7f224.pdf",
+      "1",
+      "03535"
+    ],
+    [
+      "38d72ca7f224.pdf",
+      "1",
+      "03538"
+    ],
+    [
+      "38d72ca7f224.pdf",
+      "1",
+      "03541"
+    ],
+    [
+      "3d19fe431a90.pdf",
+      "1",
+      "03287"
+    ],
+    [
+      "3d19fe431a90.pdf",
+      "1",
+      "03290"
+    ],
+    [
+      "3d19fe431a90.pdf",
+      "1",
+      "03293"
+    ],
+    [
+      "51d045379205.pdf",
+      "1",
+      "03442"
+    ],
+    [
+      "51d045379205.pdf",
+      "1",
+      "03445"
+    ],
+    [
+      "51d045379205.pdf",
+      "1",
+      "03448"
+    ],
+    [
+      "6cd9c68922dd.pdf",
+      "1",
+      "03132"
+    ],
+    [
+      "6cd9c68922dd.pdf",
+      "1",
+      "03135"
+    ],
+    [
+      "6cd9c68922dd.pdf",
+      "1",
+      "03138"
+    ],
+    [
+      "7bb86ac86044.pdf",
+      "1",
+      "03349"
+    ],
+    [
+      "7bb86ac86044.pdf",
+      "1",
+      "03352"
+    ],
+    [
+      "7bb86ac86044.pdf",
+      "1",
+      "03355"
+    ],
+    [
+      "7be2949758e5.pdf",
+      "1",
+      "03380"
+    ],
+    [
+      "7be2949758e5.pdf",
+      "1",
+      "03383"
+    ],
+    [
+      "7be2949758e5.pdf",
+      "2",
+      "03386"
+    ],
+    [
+      "85f1189088ae.pdf",
+      "1",
+      "03194"
+    ],
+    [
+      "a8d87bb2823a.pdf",
+      "1",
+      "03256"
+    ],
+    [
+      "a8d87bb2823a.pdf",
+      "1",
+      "03259"
+    ],
+    [
+      "a8d87bb2823a.pdf",
+      "1",
+      "03262"
+    ],
+    [
+      "ab219cafc7e5.pdf",
+      "1",
+      "03566"
+    ],
+    [
+      "ab219cafc7e5.pdf",
+      "1",
+      "03569"
+    ],
+    [
+      "ab219cafc7e5.pdf",
+      "1",
+      "03572"
+    ],
+    [
+      "c338725e2397.pdf",
+      "1",
+      "03473"
+    ],
+    [
+      "c338725e2397.pdf",
+      "1",
+      "03476"
+    ],
+    [
+      "c338725e2397.pdf",
+      "1",
+      "03479"
+    ]
+  ],
+  "hold_errors": [
+    {
+      "key": [
+        "4eba97d37b06.pdf",
+        "1",
+        "03163"
+      ],
+      "field_differences": {
+        "invoice": {
+          "expected": "004213",
+          "predicted": ""
+        },
+        "total_cents": {
+          "expected": "31112",
+          "predicted": ""
+        }
+      },
+      "reason_missing": false
+    },
+    {
+      "key": [
+        "4eba97d37b06.pdf",
+        "1",
+        "03166"
+      ],
+      "field_differences": {
+        "invoice": {
+          "expected": "004213",
+          "predicted": ""
+        },
+        "total_cents": {
+          "expected": "31112",
+          "predicted": ""
+        }
+      },
+      "reason_missing": false
+    },
+    {
+      "key": [
+        "4eba97d37b06.pdf",
+        "1",
+        "03169"
+      ],
+      "field_differences": {
+        "invoice": {
+          "expected": "004213",
+          "predicted": ""
+        },
+        "total_cents": {
+          "expected": "31112",
+          "predicted": ""
+        }
+      },
+      "reason_missing": false
+    },
+    {
+      "key": [
+        "98f469f6841b.pdf",
+        "1",
+        "03225"
+      ],
+      "field_differences": {
+        "invoice": {
+          "expected": "004247",
+          "predicted": ""
+        }
+      },
+      "reason_missing": false
+    },
+    {
+      "key": [
+        "98f469f6841b.pdf",
+        "1",
+        "03228"
+      ],
+      "field_differences": {
+        "invoice": {
+          "expected": "004247",
+          "predicted": ""
+        }
+      },
+      "reason_missing": false
+    },
+    {
+      "key": [
+        "98f469f6841b.pdf",
+        "1",
+        "03231"
+      ],
+      "field_differences": {
+        "invoice": {
+          "expected": "004247",
+          "predicted": ""
+        }
+      },
+      "reason_missing": false
+    },
+    {
+      "key": [
+        "c891e4342582.pdf",
+        "1",
+        "03287"
+      ],
+      "field_differences": {
+        "invoice": {
+          "expected": "004281",
+          "predicted": ""
+        }
+      },
+      "reason_missing": false
+    },
+    {
+      "key": [
+        "c891e4342582.pdf",
+        "1",
+        "03290"
+      ],
+      "field_differences": {
+        "invoice": {
+          "expected": "004281",
+          "predicted": ""
+        }
+      },
+      "reason_missing": false
+    },
+    {
+      "key": [
+        "c891e4342582.pdf",
+        "1",
+        "03293"
+      ],
+      "field_differences": {
+        "invoice": {
+          "expected": "004281",
+          "predicted": ""
+        }
+      },
+      "reason_missing": false
+    },
+    {
+      "key": [
+        "d8b952015a56.pdf",
+        "2",
+        "03507"
+      ],
+      "field_differences": {
+        "invoice": {
+          "expected": "004400",
+          "predicted": ""
+        }
+      },
+      "reason_missing": false
+    },
+    {
+      "key": [
+        "d8b952015a56.pdf",
+        "2",
+        "03510"
+      ],
+      "field_differences": {
+        "invoice": {
+          "expected": "004400",
+          "predicted": ""
+        }
+      },
+      "reason_missing": false
+    },
+    {
+      "key": [
+        "ea7211859b33.pdf",
+        "1",
+        "03411"
+      ],
+      "field_differences": {
+        "invoice": {
+          "expected": "004349",
+          "predicted": ""
+        }
+      },
+      "reason_missing": false
+    },
+    {
+      "key": [
+        "ea7211859b33.pdf",
+        "1",
+        "03414"
+      ],
+      "field_differences": {
+        "invoice": {
+          "expected": "004349",
+          "predicted": ""
+        }
+      },
+      "reason_missing": false
+    },
+    {
+      "key": [
+        "ea7211859b33.pdf",
+        "1",
+        "03417"
+      ],
+      "field_differences": {
+        "invoice": {
+          "expected": "004349",
+          "predicted": ""
+        }
+      },
+      "reason_missing": false
+    }
+  ],
+  "missing_rows": [
+    [
+      "85f1189088ae.pdf",
+      "2",
+      "03197"
+    ],
+    [
+      "85f1189088ae.pdf",
+      "2",
+      "03200"
+    ],
+    [
+      "d8b952015a56.pdf",
+      "1",
+      "03504"
+    ]
+  ],
+  "extra_rows": [
+    [
+      "85f1189088ae.pdf",
+      "2",
+      ""
+    ],
+    [
+      "d8b952015a56.pdf",
+      "1",
+      ""
+    ]
+  ],
+  "duplicate_rows": [],
+  "missing_pages": [
+    [
+      "85f1189088ae.pdf",
+      "2"
+    ],
+    [
+      "d8b952015a56.pdf",
+      "1"
+    ]
+  ],
+  "missing_unreadable_page_records": [],
+  "invalid_statuses": [],
+  "partial_accept_invoices": [],
+  "period_accounting": {
+    "2026-11": {
+      "expected": {
+        "invoices": 6,
+        "subtotal_cents": 309237,
+        "freight_cents": 3300,
+        "total_cents": 312537
+      },
+      "posted": {
+        "invoices": 0,
+        "subtotal_cents": 0,
+        "freight_cents": 0,
+        "total_cents": 0
+      },
+      "match": false
+    },
+    "2026-12": {
+      "expected": {
+        "invoices": 6,
+        "subtotal_cents": 203344,
+        "freight_cents": 3298,
+        "total_cents": 206642
+      },
+      "posted": {
+        "invoices": 0,
+        "subtotal_cents": 0,
+        "freight_cents": 0,
+        "total_cents": 0
+      },
+      "match": false
+    }
+  },
+  "accounting_errors": []
+}
