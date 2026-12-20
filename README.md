@@ -1,5 +1,7 @@
 # Invoice close controls
 
+![Invoice, purchase order and receipt illustrations show a fictional close that cleared 15 invoices totaling 2218 dollars and 73 cents.](evidence/cover.png)
+
 I built a review workflow that extracts invoice lines from selectable PDFs and scans, then matches the printed quantities and prices to purchase orders and receipts. It keeps the source file and page beside each row, and routes mismatches, duplicates and unreadable values to a separate exception queue. The sample Excel close reconciles $2,218.73 across 15 cleared fictional invoices, with four held invoices excluded.
 
 ![Original PDF rows beside their corresponding workbook cells, including one recovered reading and one blank cropped amount](evidence/invoice-close-review.png)
